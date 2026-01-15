@@ -1,0 +1,340 @@
+/* NightLamp Studios - Standard CSS Reset & Variables */
+:root {
+--bg-darker: #020617;
+--bg-dark: #0f172a;
+--bg-sidebar: rgba(15, 23, 42, 0.8);
+--bg-button: #1e293b;
+--border-color: #1e293b;
+--primary: #f59e0b;
+--primary-hover: #fbbf24;
+--text-main: #f8fafc;
+--text-muted: #94a3b8;
+--text-dark: #0f172a;
+}
+
+.nl-app {
+min-height: 100vh;
+background-color: var(--bg-dark);
+color: var(--text-main);
+display: flex;
+flex-direction: column;
+font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Header */
+.nl-header {
+height: 64px;
+border-bottom: 1px solid var(--border-color);
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 24px;
+background-color: rgba(15, 23, 42, 0.7);
+backdrop-filter: blur(16px);
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+.nl-logo-area {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.nl-logo-icon {
+width: 32px;
+height: 32px;
+background-color: var(--primary);
+border-radius: 8px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--text-dark);
+box-shadow: 0 0 15px rgba(245, 158, 11, 0.3);
+}
+
+.nl-logo-text {
+font-size: 18px;
+font-weight: 800;
+letter-spacing: -0.02em;
+}
+
+.nl-logo-text span {
+color: var(--primary-hover);
+}
+
+.nl-header-actions {
+display: flex;
+gap: 12px;
+}
+
+/* Main Layout */
+.nl-main {
+flex: 1;
+display: flex;
+overflow: hidden;
+}
+
+.nl-workspace {
+flex: 1;
+background-color: var(--bg-darker);
+background-image: radial-gradient(circle at 50% 50%, #1e293b 0%, #020617 100%);
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 40px;
+overflow: auto;
+position: relative;
+}
+
+.nl-empty-state {
+max-width: 448px;
+width: 100%;
+aspect-ratio: 16/9;
+border: 2px dashed var(--border-color);
+border-radius: 24px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 16px;
+cursor: pointer;
+transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nl-empty-state:hover {
+border-color: var(--primary);
+background-color: rgba(245, 158, 11, 0.05);
+transform: translateY(-2px);
+}
+
+.nl-empty-icon {
+width: 64px;
+height: 64px;
+background-color: var(--bg-button);
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+color: var(--text-muted);
+}
+
+/* Sidebar */
+.nl-sidebar {
+width: 320px;
+border-left: 1px solid var(--border-color);
+background-color: var(--bg-sidebar);
+backdrop-filter: blur(20px);
+padding: 24px;
+display: flex;
+flex-direction: column;
+gap: 28px;
+overflow-y: auto;
+}
+
+.nl-section-title {
+font-size: 11px;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 0.12em;
+color: var(--text-muted);
+margin-bottom: 14px;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+/* Buttons & Presets */
+.nl-btn {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 8px;
+padding: 10px 20px;
+border-radius: 12px;
+font-size: 14px;
+font-weight: 600;
+border: none;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.nl-btn-secondary {
+background-color: var(--bg-button);
+color: var(--text-main);
+border: 1px solid transparent;
+}
+
+.nl-btn-secondary:hover {
+background-color: #334155;
+border-color: #475569;
+}
+
+.nl-btn-primary {
+background-color: var(--primary);
+color: var(--text-dark);
+box-shadow: 0 4px 12px rgba(245, 158, 11, 0.2);
+}
+
+.nl-btn-primary:hover {
+background-color: var(--primary-hover);
+transform: translateY(-1px);
+box-shadow: 0 6px 16px rgba(245, 158, 11, 0.3);
+}
+
+.nl-grid-presets {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 8px;
+}
+
+.nl-preset-item {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 12px 8px;
+border-radius: 12px;
+border: 1px solid var(--border-color);
+background-color: rgba(30, 41, 59, 0.3);
+color: var(--text-muted);
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.nl-preset-item:hover {
+border-color: #475569;
+background-color: rgba(30, 41, 59, 0.6);
+}
+
+.nl-preset-item.active {
+background-color: rgba(245, 158, 11, 0.1);
+border-color: var(--primary);
+color: var(--primary-hover);
+}
+
+.nl-preset-item span {
+font-size: 10px;
+font-weight: 500;
+margin-top: 6px;
+}
+
+/* Resolution Inputs */
+.nl-res-inputs {
+display: flex;
+align-items: center;
+gap: 10px;
+background-color: rgba(15, 23, 42, 0.6);
+padding: 14px;
+border-radius: 14px;
+border: 1px solid var(--border-color);
+}
+
+.nl-input-group {
+flex: 1;
+}
+
+.nl-input-group label {
+display: block;
+font-size: 10px;
+font-weight: 600;
+color: var(--text-muted);
+margin-bottom: 6px;
+}
+
+.nl-input-group input {
+background: transparent;
+border: none;
+width: 100%;
+color: white;
+font-family: 'JetBrains Mono', monospace;
+font-size: 14px;
+}
+
+.nl-input-group input:focus {
+outline: none;
+}
+
+/* Crop Tooling */
+.nl-image-container {
+position: relative;
+box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.7);
+background-color: var(--bg-darker);
+border-radius: 4px;
+overflow: hidden;
+}
+
+.nl-base-img {
+max-height: 70vh;
+display: block;
+pointer-events: none;
+opacity: 0.3;
+filter: blur(2px) grayscale(0.5);
+}
+
+.nl-crop-box {
+position: absolute;
+z-index: 10;
+border: 2px solid var(--primary);
+box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.7);
+cursor: move;
+}
+
+.nl-crop-box::after {
+content: '';
+position: absolute;
+inset: 0;
+background-image:
+linear-gradient(to right, rgba(255,255,255,0.1) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(255,255,255,0.1) 1px, transparent 1px);
+background-size: 33.33% 33.33%;
+pointer-events: none;
+}
+
+.nl-crop-preview {
+position: absolute;
+inset: 0;
+overflow: hidden;
+pointer-events: none;
+}
+
+.nl-crop-preview img {
+position: absolute;
+max-width: none;
+max-height: none;
+}
+
+.nl-handle {
+position: absolute;
+width: 14px;
+height: 14px;
+background-color: var(--primary);
+border: 3px solid var(--bg-darker);
+border-radius: 4px;
+z-index: 20;
+transition: transform 0.1s ease;
+}
+
+.nl-handle:hover {
+transform: scale(1.2);
+}
+
+.nl-handle-tl { top: -8px; left: -8px; cursor: nwse-resize; }
+.nl-handle-tr { top: -8px; right: -8px; cursor: nesw-resize; }
+.nl-handle-bl { bottom: -8px; left: -8px; cursor: nesw-resize; }
+.nl-handle-br { bottom: -8px; right: -8px; cursor: nwse-resize; }
+
+/* Footer */
+.nl-footer {
+height: 36px;
+border-top: 1px solid var(--border-color);
+background-color: #020617;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 24px;
+font-size: 11px;
+color: var(--text-muted);
+letter-spacing: 0.02em;
+}
