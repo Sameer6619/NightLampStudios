@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NightLampStudios/static/css/main.e6c13ad2.css",
+    "main.js": "/NightLampStudios/static/js/main.7bd7d2ce.js",
+    "static/js/453.407f57d6.chunk.js": "/NightLampStudios/static/js/453.407f57d6.chunk.js",
+    "index.html": "/NightLampStudios/index.html",
+    "main.e6c13ad2.css.map": "/NightLampStudios/static/css/main.e6c13ad2.css.map",
+    "main.7bd7d2ce.js.map": "/NightLampStudios/static/js/main.7bd7d2ce.js.map",
+    "453.407f57d6.chunk.js.map": "/NightLampStudios/static/js/453.407f57d6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7bd7d2ce.js"
+  ]
+}
